@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+        }
+
+        .header {
+            height: 30px;
+            background-color: black;
+            position: fixed;
+            width: 100%;
+            z-index: 1;
+        }
+
+        ul {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+
+
+        }
+
+        li {
+            list-style: none;
+            margin-top: 5px;
+        }
+
+        li a {
+            text-decoration: none;
+            color: gray;
+            transition: 0.2s ease-in;
+        }
+
+        li a:hover {
+            color: orangered;
+
+        }
+
+        .navbar {
+            height: 147px;
+            background-color: rgb(83, 70, 70);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            transform: translate(0px,30px);
+        }
+
+        .logo img {
+            height: 110px;
+            width: 120px;
+        }
+
+        .logo h1 {
+            color: white;
+
+        }
+
+        span {
+            color: rgb(16, 236, 16);
+        }
+
+        .content {
+            margin-top: -30px;
+            transform: translate(100px, 0px);
+
+        }
+
+        .btn {
+            height: 37px;
+            width: 110px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.2s ease-in;
+            border: none;
+        }
+
+        .btn:hover {
+            background-color: orangered;
+        }
+        .btn a{
+            text-decoration: none;
+            color: black;
+        }
+
+        .search {
+            transform: translate(1100px, -80px);
+            display: flex;
+            align-items: center;
+
+        }
+
+        .icon {
+            height: 20px;
+            width: 27px;
+            border-radius: 6px;
+            background-color: violet;
+            box-shadow: 3px 3px 3px black;
+            transform: translate(27px, 0px);
+
+
+        }
+
+        .search input {
+            height: 20px;
+            width: 200px;
+            border-radius: 6px;
+            text-align: center;
+            box-shadow: 3px 3px 3px black;
+            border: none;
+        }
+
+
+        .webpage h1 {
+            margin-top: 30px;
+            margin-left: 20px;
+            /* border: 2px solid black;
+            border-top: none;
+            border-left: none;
+            border-right: none; */
+            width: 500px;
+            text-shadow: 5px 5px 5px gray;
+            color: orangered;
+        }
+
+        .left {
+            display: flex;
+        }
+
+        .left p {
+             color: rgb(88, 84, 84);
+            font-family: sans-serif;
+            margin-top: 30px;
+            line-height: 25px;
+            margin-right: 100px;
+            margin-left: 20px;
+        }
+
+        .left img {
+            height: 500px;
+            width: 500px;
+        }
+
+        .right img {
+            height: 500px;
+            width: 550px;
+            margin-top: 30px;
+        }
+
+        .right {
+            display: flex;
+        }
+
+        .right p {
+            margin-top: 100px;
+            margin-left: 40px;
+            margin-right: 100px;
+            line-height: 25px;
+         color: rgb(88, 84, 84);
+         font-family: sans-serif;
+
+        }
+
+        #h {
+            transform: translate(570px, 40px);
+        }
+
+        footer {
+            height: 100px;
+            background-color: rgb(46, 42, 42);
+            margin-top: 30px;
+            
+
+        }
+
+        .foot ul li {
+            color: gray;
+            font-weight: bold;
+        }
+
+        pre {
+            text-align: center;
+            color: rgb(233, 198, 198);
+            font-size: 14px;
+            margin-top: 7px;
+        }
+
+        .last p {
+            text-align: center;
+            color: gray;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <ul>
+            <li><a href="http://127.0.0.1:5500/index.html">Home</a></li>
+            <li><a href="http://127.0.0.1:5500/about.html">About us</a></li>
+            <li><a href="http://127.0.0.1:5500/contact.html">Contact us</a></li>
+        </ul>
+    </div>
+
+    <div class="navbar">
+        <div class="logo">
+            <img src="/photos/logo2-removebg-preview.png" alt="">
+            <h1>Company <span>Name</span></h1>
+        </div>
+        <div class="content">
+            <ul>
+                <button class="btn"><a href="http://127.0.0.1:5500/web%20layout.html">Web Layouts</a></button>
+                <button class="btn"><a href="http://127.0.0.1:5500/logo.html">Logo</a></button>
+                <button class="btn"><a href="http://127.0.0.1:5500/Banner.html">Banner</a></button>
+                <button class="btn"><a href="http://127.0.0.1:5500/Flayer.html">Flayer</a></button>
+            </ul>
+        </div>
+        <div class="search">
+            <div class="icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <input type="text" placeholder="search hear">
+        </div>
+
+        <div class="webpage">
+            <h1><u>Web Layout Templates</u></h1>
+
+            <div class="left">
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Molestias mollitia, quia odio optio sunt
+                    iusto iure deserunt corporis inventore dolor ipsam pariatur necessitatibus tempora voluptate
+                    architecto. Eveniet odio laudantium ipsum.
+                    Fugiat ea dicta modi necessitatibus nulla. Aperiam tempore repellat tempora quae natus, veritatis
+                    atque nihil dolorem modi officia quis ullam aspernatur, deleniti quaerat nemo. Enim iure rerum
+                    porro. Officiis, commodi.
+                    Nemo id, laborum, nam dolore tempore perferendis quibusdam debitis ipsum quisquam fuga fugit tenetur
+                    quasi consequuntur dolorem neque incidunt. Maxime animi sed quidem quia temporibus magni impedit
+                    accusamus optio laudantium? <br>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam recusandae nemo at consectetur,
+                    cupiditate aliquid eligendi distinctio incidunt voluptas quia. Iusto libero consectetur earum atque
+                    neque laudantium deserunt in fuga!
+                    Aspernatur, dolorem consectetur unde, eaque sequi fugiat ullam nobis recusandae a odit non molestias
+                    porro eum! Illo labore tempora eveniet. Nam laboriosam sint esse ea! Sequi dolorum eveniet vel
+                    repudiandae?
+                 </p>
+
+
+                <img src="/photos/layout first.jpg" alt="">
+
+
+            </div>
+            <h1 id="h"><u>Second Template</u></h1>
+            <div class="right">
+                <img src="/photos/layout2.jpg" alt="">
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Molestias mollitia, quia odio optio sunt
+                    iusto iure deserunt corporis inventore dolor ipsam pariatur necessitatibus tempora voluptate
+                    architecto. Eveniet odio laudantium ipsum.
+                    Fugiat ea dicta modi necessitatibus nulla. Aperiam tempore repellat tempora quae natus, veritatis
+                    atque nihil dolorem modi officia quis ullam aspernatur, deleniti quaerat nemo. Enim iure rerum
+                    porro. Officiis, commodi.
+                    Nemo id, laborum, nam dolore tempore perferendis quibusdam debitis ipsum quisquam fuga fugit tenetur
+                    quasi consequuntur dolorem neque incidunt. Maxime animi sed quidem quia temporibus magni impedit
+                    accusamus optio laudantium?
+                    <br>
+                    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Suscipit, asperiores iusto placeat quidem
+                    at dolores aliquam atque beatae neque quia quasi omnis, fugiat dicta deleniti. Numquam optio
+                    accusamus at beatae.
+                   
+                 
+                </p>
+            </div>
+        </div>
+
+        <footer>
+            <div class="foot">
+                <ul>
+                    <li>Pages:</li>
+                    <li>Home</li>
+                    <li>About us </li>
+                    <li>Contact us</li>
+
+                </ul>
+            </div>
+            <div class="last">
+                <pre>Our Activities: Web graphics - Logo - Banner - Flayer - Broucher etc designing.</pre>
+                <p>Copyright 2010 by artiful tonu, All rights reserved. <br> Design a modern web 2.0 styled web layout.
+                </p>
+            </div>
+        </footer>
+</body>
+
+</html>

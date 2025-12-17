@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+    margin: 0px;
+    padding: 0px;
+}
+.header{
+    height: 30px;
+    background-color: black;
+    position: fixed;
+    width: 100%;
+    z-index: 1;
+}
+ul{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    
+    
+}
+li{
+    list-style:none ;
+    margin-top: 5px;
+}
+li a{
+    text-decoration: none;
+    color: gray;    
+    transition: 0.2s ease-in;
+}
+li a:hover{
+    color: orangered;
+
+}
+.navbar{
+    height: 147px;
+    background-color: rgb(83, 70, 70);
+}
+.logo{
+    display: flex;
+    align-items: center;
+    transform: translate(-30px,5px);
+}
+.logo img{
+    height: 110px;
+    width: 120px;
+}
+.logo h1{
+    color: white;
+    
+}
+span{
+    color:rgb(16, 236, 16);
+}
+.content{
+    margin-top: -30px;
+    transform: translate(100px,0px);
+    
+}
+.btn{
+    height: 37px;
+    width: 110px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.2s ease-in;
+    border: none;
+    transform: translate(0px,-10px);
+}
+.btn:hover{
+    background-color: orangered;
+}
+.btn a{
+   text-decoration: none;
+    color: black;
+        }
+.search{
+    transform: translate(1100px,-80px);
+    display: flex;
+    align-items: center;
+    
+}
+.icon{
+    height: 20px;
+    width: 27px;
+   border-radius: 6px;
+    background-color:violet;  
+   box-shadow: 3px 3px 3px black;
+   transform: translate(27px,0px);
+
+
+}
+.search input{
+    height: 20px;
+    width: 200px;
+    border-radius: 6px;
+    text-align: center;
+    box-shadow: 3px 3px 3px black;
+    border: none;
+}
+.article{
+    height: 230px;
+    background-color: orangered;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.more{
+    height: 200px;
+    width: 230px;
+    background-color: red;
+    /* position: relative;
+    left: 10px;
+    top: 10px; */
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px  black;
+    
+}
+.more h1{
+    color: rgb(18, 228, 18);
+    text-align: center;
+}
+.more p{
+    color: white;
+    margin-left: 5px;
+    font-size: small;
+    line-height: 20px;
+    
+}
+.box2 img{
+    height: 120px;
+    width: 400px;
+    transform: translate(-100px,50px);
+}
+.feature{
+    height: 200px;
+    width: 500px;
+    /* position: relative;
+    left: 550px;
+    top: 15px; */
+}
+.feature h1{
+    color: white;
+}
+.feature p{
+    color: white;
+    line-height: 23px;
+    font-family: sans-serif;
+    font-size: small;
+}
+.hero{
+    display: flex;
+}
+.welcome h1{
+    margin-top: 10px;
+    margin-left: 80px;
+    border-left: none;
+    border-top: none;
+    border-right: none;
+    border-bottom: 2px solid gray;
+    width: 700px;
+}
+#u{
+    margin-top: 60px;
+}
+.welcome p{
+    margin-left:80px ;
+    margin-top: 30px;
+    line-height: 23px;
+}
+.latest{
+    height: 580px;
+    width: 560px;
+    background-color: orangered;
+    margin-top: 50px;
+    
+}
+.box1{
+    display: flex;
+}
+img{
+    height: 330px;
+    width: 300px;
+    margin-left: 110px;
+    margin-top: 10px;
+}
+.box2{
+    display: flex;
+    margin-right: 220px;
+    margin-top: 20px;
+    width: 300px;
+}
+.box2 img{
+    margin-left: 200px;
+}
+footer{
+    height: 100px;
+    background-color: rgb(46, 42, 42);
+
+}
+.foot ul li{
+    color: gray;
+    font-weight: bold;
+}
+pre{
+    text-align: center;
+    color: rgb(233, 198, 198);
+    font-size: 14px;
+    margin-top: 7px;
+}
+.last p{
+    text-align: center;
+    color: gray;
+    margin-top: 10px;
+}
+
+@media (max-width:768px){
+    .header{
+        height: auto;
+        width: auto;
+    }
+    .header ul{
+        flex-direction: column;
+    }
+    .heading-1{
+        display: none;
+    }
+    .navbar{
+        flex-direction: column;
+        background: none;
+    }
+    .search{
+        display: none;
+    }
+    .article{
+        height: auto;
+        flex-direction: column;
+        gap: 30px;
+    }
+    .content ul{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 30px;
+    }
+    .latest{
+        display: none;
+    }
+    .foot{
+        margin-top: 30px;
+        height: auto;
+        width: auto;
+    }
+    .foot ul{
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+}
+    </style>
+</head>
+<body>
+    
+    <div class="header">
+        <ul>
+            <li><a href="http://127.0.0.1:5500/index.html">Home</a></li>
+            <li><a href="http://127.0.0.1:5500/about.html">About us</a></li>
+            <li><a href="http://127.0.0.1:5500/contact.html">Contact us</a></li>
+        </ul>
+    </div>
+
+    <div class="navbar">
+        <div class="logo">
+            <img src="/photos/logo2-removebg-preview.png" alt="">
+            <h1 class="heading-1">Company <span>Name</span></h1>
+        </div>
+        <div class="content">
+            <ul>
+                <button class="btn"><a href="http://127.0.0.1:5500/web%20layout.html">Web Layouts</a></button>
+                <button class="btn"><a href="http://127.0.0.1:5500/logo.html">Logo</a></button>
+                <button class="btn"><a href="http://127.0.0.1:5500/Banner.html">Banner</a></button>
+                <button class="btn"><a href="http://127.0.0.1:5500/Flayer.html">Flayer</a></button>
+            </ul>
+        </div>
+        <!-- <div class="search">
+        <div class="icon">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <input type="text" placeholder="search hear">
+    </div> -->
+
+    <div class="article">
+        <div class="more">
+            <h1>More Service</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Facilis quos autem nam optio dolores quo eaque fugit laboriosam rem eligendi, quia vero dolorum labore soluta, impedit, voluptate molestias. Atque, quisquam!</p>
+
+        </div>
+        <div class="feature">
+            <h1>Featured Content Title</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque, soluta nam! Accusantium culpa impedit beatae quaerat iusto quisquam harum repudiandae facere dolor, aliquid voluptates cumque, eos aperiam, omnis est veniam!
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae itaque natus incidunt ea odit vero vel consequuntur. Delectus, aut illo tenetur velit nulla neque itaque, dolorem unde saepe, amet omnis.
+            </p>
+        </div>
+    </div>
+    <div class="hero">
+        <div class="welcome">
+        <h1>Welcome to our site...</h1>
+        <p id="u">Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum temporibus mollitia iste veritatis reiciendis odit repellat libero ipsum repellendus, exercitationem nulla! Illo exercitationem molestiae nulla neque accusamus quidem ab quam?
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Similique voluptatibus accusamus minus. Officia expedita quis, ipsa eos similique facere est iusto temporibus quam soluta? Repellendus quis vitae dolor voluptatem quod.
+        </p>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Animi, porro. Exercitationem animi libero architecto illum, excepturi magnam sit, explicabo corporis mollitia iusto ducimus sunt. Exercitationem ducimus saepe voluptatibus quod nemo!
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit, voluptates natus omnis veniam ea amet sit recusandae. Exercitationem maiores assumenda, deserunt, cum reiciendis, odit quasi porro dicta vitae molestias ipsum.
+        </p>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Animi, porro. Exercitationem animi libero architecto illum, excepturi magnam sit, explicabo corporis mollitia iusto ducimus sunt. Exercitationem ducimus saepe voluptatibus quod nemo!
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit, voluptates natus omnis veniam ea amet sit recusandae. Exercitationem maiores assumenda, deserunt, cum reiciendis, odit quasi porro dicta vitae molestias ipsum.
+        </p>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Animi, porro. Exercitationem animi libero architecto illum, excepturi magnam sit, explicabo corporis mollitia iusto ducimus sunt. Exercitationem ducimus saepe voluptatibus quod nemo!
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit, voluptates natus omnis veniam ea amet sit recusandae. Exercitationem maiores assumenda, deserunt, cum reiciendis, odit quasi porro dicta vitae molestias ipsum.
+        </p>
+        </div>
+        <div class="latest">
+            <div class="box1">
+                <input type="checkbox">
+                <h2>Modern web 2.0 styled web Templete.</h2>
+            </div>
+            <img src="/photos/Modern.png" alt="">
+            <div class="box2">
+           <input type="checkbox" id="what">
+           <h2>Banner Design</h2>
+                <img src="/photos/4685339.jpg" alt="">
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="foot">
+            <ul>
+                <li>Pages:</li>
+                <li>Home</li>
+                <li>About us </li>
+                <li>Contact us</li>
+                
+            </ul>
+        </div>
+        <div class="last">
+            <pre>Our Activities: Web graphics - Logo - Banner - Flayer - Broucher etc designing.</pre>
+            <p>Copyright 2010 by artiful tonu, All rights reserved. <br> Design a modern web 2.0 styled web layout.</p>
+        </div>
+    </footer>
+
+    
+</body>
+</html>

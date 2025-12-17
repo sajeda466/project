@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+         * {
+            margin: 0px;
+            padding: 0px;
+        }
+
+        .header {
+            height: 30px;
+            background-color: black;
+            position: fixed;
+            width: 100%;
+            z-index: 1;
+        }
+
+        ul {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+
+
+        }
+
+        li {
+            list-style: none;
+            margin-top: 5px;
+        }
+
+        li a {
+            text-decoration: none;
+            color: gray;
+            transition: 0.2s ease-in;
+        }
+
+        li a:hover {
+            color: orangered;
+
+        }
+
+        .navbar {
+            height: 147px;
+            background-color: rgb(83, 70, 70);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            transform: translate(0px,30px);
+        }
+
+        .logo img {
+            height: 110px;
+            width: 120px;
+        }
+
+        .logo h1 {
+            color: white;
+
+        }
+
+        span {
+            color: rgb(16, 236, 16);
+        }
+
+        .content {
+            margin-top: -30px;
+            transform: translate(100px, 0px);
+
+        }
+
+        .btn {
+            height: 37px;
+            width: 110px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.2s ease-in;
+            border: none;
+        }
+
+        .btn:hover {
+            background-color: orangered;
+        }
+        .btn a{
+            text-decoration: none;
+            color: black;
+        }
+        .search {
+            transform: translate(1100px, -80px);
+            display: flex;
+            align-items: center;
+
+        }
+
+        .icon {
+            height: 20px;
+            width: 27px;
+            border-radius: 6px;
+            background-color: violet;
+            box-shadow: 3px 3px 3px black;
+            transform: translate(27px, 0px);
+
+
+        }
+
+        .search input {
+            height: 20px;
+            width: 200px;
+            border-radius: 6px;
+            text-align: center;
+            box-shadow: 3px 3px 3px black;
+            border: none;
+        }
+
+        .company img{
+            height: 400px;
+            width: 400px;
+            transform: translate(10px,50px);
+        
+            /* animation: ab 3s ease-in ; */
+            
+            
+         /* }
+        @keyframes ab{
+            from{
+                height: 100px;
+                width: 100px;
+            }
+            to{
+                transform: scale(1);
+            }  */
+        }
+        .log{
+            display: flex;
+        }
+        .title {
+        margin-top: 20px;
+        margin-left: 300px;
+        
+            
+        }
+        .title h1{
+            margin-top: 20px;
+            
+            color: orangered;
+            text-shadow: 5px 5px 5px gray;
+            font-family: sans-serif;
+        }
+        .title p{
+            margin-top: 20px;
+            line-height: 25px;
+            font-family: sans-serif;
+             color: rgb(88, 84, 84);
+        }
+        .s h1{
+            text-align: center;
+            margin-top: 100px;
+            color: orangered;
+            text-shadow: 5px 5px 5px gray;
+            
+        }
+     
+        .s p{
+            margin-top: 30px;
+            text-align: center;
+            line-height: 25px;
+            margin-left: 100px;
+            margin-right: 100px;
+            font-family: sans-serif;
+             color: rgb(88, 84, 84);
+        }
+        .a img{
+            height: 240px;
+            width: 260px;
+            margin-top: 90px;
+            margin-left: 60px;  
+            animation: ab 3s ease-in  infinite ;  
+        }
+        @keyframes ab{
+            from{
+                height: 100px;
+                width: 100px;
+            }
+            to{
+                height: 240px;
+            width: 260px;
+            }
+        }
+
+          footer {
+            height: 100px;
+            background-color: rgb(46, 42, 42);
+            margin-top: 30px;
+            margin-top: 200px;
+
+        }
+
+        .foot ul li {
+            color: gray;
+            font-weight: bold;
+        }
+
+        pre {
+            text-align: center;
+            color: rgb(233, 198, 198);
+            font-size: 14px;
+            margin-top: 7px;
+        }
+
+        .last p {
+            text-align: center;
+            color: gray;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+     <div class="header">
+        <ul>
+            <li><a href="http://127.0.0.1:5500/index.html">Home</a></li>
+            <li><a href="http://127.0.0.1:5500/about.html">About us</a></li>
+            <li><a href="http://127.0.0.1:5500/contact.html">Contact us</a></li>
+        </ul>
+    </div>
+
+    <div class="navbar">
+        <div class="logo">
+            <img src="/photos/logo2-removebg-preview.png" alt="">
+            <h1>Company <span>Name</span></h1>
+        </div>
+        <div class="content">
+            <ul>
+                <button class="btn"><a href="http://127.0.0.1:5500/web%20layout.html">Web Layouts</a></button>
+                <button class="btn"><a href="http://127.0.0.1:5500/logo.html">Logo</a></button>
+                <button class="btn"><a href="http://127.0.0.1:5500/Banner.html">Banner</a></button>
+                <button class="btn"><a href="http://127.0.0.1:5500/Flayer.html">Flayer</a></button>
+            </ul>
+        </div>
+        <div class="search">
+        <div class="icon">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <input type="text" placeholder="search hear">
+    </div>
+
+    <div class="log">
+        <div class="company">
+        <img src="/photos/logo2-removebg-preview.png" alt="">
+        </div>
+        <div class="title">
+            <h1><u>Company Logo.</u></h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid quae vero voluptatum architecto. Eveniet dolor numquam totam quae, voluptate iure quidem cumque ea non aperiam expedita omnis tempora! Officia, consequuntur?
+            Quas asperiores exercitationem fugit reprehenderit explicabo illo, odit ad enim officia dolorum hic, cupiditate praesentium alias deserunt itaque porro veniam maiores dicta ratione fuga suscipit natus incidunt perspiciatis. Nihil, dolorem.
+            Et illum autem dolore quia quaerat ullam obcaecati esse laudantium tenetur explicabo repudiandae error incidunt eius accusantium veritatis perspiciatis, reprehenderit quo? Exercitationem veritatis laboriosam modi similique doloribus iusto quaerat ipsum.
+        <br>
+            </div>
+    </div>
+
+    <div class="latest">
+        <div class="s">
+            <h1><u>Latest Logo</u></h1>
+            <p><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid quae vero voluptatum architecto. Eveniet dolor numquam totam quae, voluptate iure quidem cumque ea non aperiam expedita omnis tempora! Officia, consequuntur?
+            Quas asperiores exercitationem fugit reprehenderit explicabo illo, odit ad enim officia dolorum hic, cupiditate praesentium alias deserunt itaque porro veniam maiores dicta ratione fuga suscipit natus incidunt perspiciatis. Nihil, dolorem.
+            Et illum autem dolore quia quaerat ullam obcaecati esse laudantium tenetur explicabo repudiandae error incidunt eius accusantium veritatis perspiciatis, reprehenderit quo? Exercitationem veritatis laboriosam modi similique doloribus iusto quaerat ipsum.
+       </p>
+        </div>
+        <div class="a">
+            <img src="/photos/img1.jpg" alt="">
+            <img src="/photos/img2.jpg" alt="">
+            
+            <img src="/photos/img3.jpg" alt="">
+            <img src="/photos/img4.jpg" alt="">
+        </div>
+    </div>
+
+     <footer>
+        <div class="foot">
+            <ul>
+                <li>Pages:</li>
+                <li>Home</li>
+                <li>About us </li>
+                <li>Contact us</li>
+                
+            </ul>
+        </div>
+        <div class="last">
+            <pre>Our Activities: Web graphics - Logo - Banner - Flayer - Broucher etc designing.</pre>
+            <p>Copyright 2010 by artiful tonu, All rights reserved. <br> Design a modern web 2.0 styled web layout.</p>
+        </div>
+    </footer>
+</body>
+</html>

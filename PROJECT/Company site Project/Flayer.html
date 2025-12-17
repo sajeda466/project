@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <style>
+         * {
+            margin: 0px;
+            padding: 0px;
+        }
+
+        .header {
+            height: 30px;
+            
+            background-color: black;
+            position: fixed;
+            width: 100%;
+            z-index: 1;
+        }
+
+        ul {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+
+
+        }
+
+        li {
+            list-style: none;
+            margin-top: 5px;
+        }
+
+        li a {
+            text-decoration: none;
+            color: gray;
+            transition: 0.2s ease-in;
+        }
+
+        li a:hover {
+            color: orangered;
+
+        }
+
+        .navbar {
+            height: 147px;
+            background-color: rgb(83, 70, 70);
+            
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            transform: translate(0px,30px);
+        }
+
+        .logo img {
+            height: 110px;
+            width: 120px;
+        }
+
+        .logo h1 {
+            color: white;
+
+        }
+
+        span {
+            color: rgb(16, 236, 16);
+        }
+
+        .content {
+            margin-top: -30px;
+            transform: translate(100px, 0px);
+
+        }
+
+        .btn {
+            height: 37px;
+            width: 110px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.2s ease-in;
+            border: none;
+        }
+
+        .btn:hover {
+            background-color: orangered;
+        }
+        .btn a{
+            text-decoration: none;
+            color: black;
+        }
+        .search {
+            transform: translate(1100px, -80px);
+            display: flex;
+            align-items: center;
+
+        }
+
+        .icon {
+            height: 20px;
+            width: 27px;
+            border-radius: 6px;
+            background-color: violet;
+            box-shadow: 3px 3px 3px black;
+            transform: translate(27px, 0px);
+
+
+        }
+
+        .search input {
+            height: 20px;
+            width: 200px;
+            border-radius: 6px;
+            text-align: center;
+            box-shadow: 3px 3px 3px black;
+            border: none;
+        }
+        .flayer{
+            margin-top: 60px;
+            margin-left: 50px;
+        }
+        .text h1{
+            color: orangered;
+            font-family: sans-serif;
+             text-shadow: 5px 5px 5px gray;
+
+        
+            
+
+        }
+        .text p{
+            margin-top: 20px;
+            line-height: 25px;
+            font-family: sans-serif;
+             color: rgb(88, 84, 84);
+
+        }
+        .flay img{
+            height: 230px;
+            width: 230px;
+            margin-top: 20px;
+            margin-left: 30px;
+            box-shadow: 5px 5px 5px gray;
+            transition: all 0.2s ease-in;
+            
+        }
+        .flayer img:hover{
+            transform: scale(1.1);
+            box-shadow: 10px 10px 10px gray;
+
+        }
+        .latest{
+            margin-left: 650px;
+            margin-top: 80px;
+        }
+        .second h1{
+            color: orangered;
+            text-shadow: 5px 5px 5px gray;
+        }
+        .second p{
+             margin-top: 20px;
+            line-height: 25px;
+            font-family: sans-serif;
+            color: rgb(88, 84, 84);
+        }
+        .second1 img{
+            height: 270px;
+            width: 240px;
+            margin-top: 30px;
+            margin-left: 30px;
+            box-shadow: 5px 5px 5px gray;
+            transition: all 0.2s ease-in;
+            
+        }
+        .second1 img:hover{
+            transform: scale(1.1);
+            box-shadow: 10px 10px 10px gray;
+        }
+         footer {
+            height: 100px;
+            background-color: rgb(46, 42, 42);
+            margin-top: 150px;
+            
+
+        }
+
+        .foot ul li {
+            color: gray;
+            font-weight: bold;
+        }
+
+        pre {
+            text-align: center;
+            color: rgb(233, 198, 198);
+            font-size: 14px;
+            margin-top: 7px;
+        }
+
+        .last p {
+            text-align: center;
+            color: gray;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+     <div class="header">
+        <ul>
+            <li><a href="http://127.0.0.1:5500/index.html">Home</a></li>
+            <li><a href="http://127.0.0.1:5500/about.html">About us</a></li>
+            <li><a href="http://127.0.0.1:5500/contact.html">Contact us</a></li>
+        </ul>
+    </div>
+
+    <div class="navbar">
+        <div class="logo">
+            <img src="/photos/logo2-removebg-preview.png" alt="">
+            <h1>Company <span>Name</span></h1>
+        </div>
+        <div class="content">
+            <ul>
+                <button class="btn"><a href="http://127.0.0.1:5500/web%20layout.html">Web Layouts</a></button>
+                <button class="btn"><a href="http://127.0.0.1:5500/logo.html">Logo</a></button>
+                <button class="btn"><a href="http://127.0.0.1:5500/Banner.html">Banner</a></button>
+                <button class="btn"><a href="http://127.0.0.1:5500/Flayer.html">Flayer</a></button>
+            </ul>
+        </div>
+        <div class="search">
+        <div class="icon">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <input type="text" placeholder="search hear">
+    </div>
+    <div class="flayer">
+        <div class="text">
+        <h1><u>Flayer Samples.</u></h1>
+        <p>“These flyers are created for various events, promotions, and public announcements. <br> Their purpose is to communicate important details quickly through a clear layout and attractive visuals. <br> Each flyer design focuses on readability, balanced spacing, and strong headlines  to grab attention. <br> Flyers are commonly used for workshops, sales events, openings, and marketing campaigns. <br> These samples reflect simple yet effective designs suitable for both online and print use.”</p>
+        </div>
+        <div class="flay">
+        <img src="/photos/2782765.jpg" alt="">
+        <img src="/photos/2026293.jpg" alt="">
+        </div>
+    </div>
+    <div class="latest">
+        <div class="second">
+            <h1><u>Flayer Updates</u></h1>
+            <p>“These flyer updates showcase our latest design work created for recent events and promotional activities. <br> Each flyer highlights key information with a simple and visually appealing layout. <br> The updated designs focus on clarity, bold titles, and attractive color combinations to improve engagement. <br> These samples represent our most recent style and the quality we aim to deliver in every project.”</p>
+        </div>
+        <div class="second1">
+            <img src="/photos/4845580.jpg" alt="">
+            <img src="/photos/5135350.jpg" alt="">
+        </div>
+    </div>
+
+    <footer>
+        <div class="foot">
+            <ul>
+                <li>Pages:</li>
+                <li>Home</li>
+                <li>About us </li>
+                <li>Contact us</li>
+                
+            </ul>
+        </div>
+        <div class="last">
+            <pre>Our Activities: Web graphics - Logo - Banner - Flayer - Broucher etc designing.</pre>
+            <p>Copyright 2010 by artiful tonu, All rights reserved. <br> Design a modern web 2.0 styled web layout.</p>
+        </div>
+    </footer>
+</body>
+</html>

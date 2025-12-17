@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+         * {
+            margin: 0px;
+            padding: 0px;
+        }
+
+        .header {
+            height: 30px;
+            background-color: black;
+            position: fixed;
+            width: 100%;
+            z-index: 1;
+        
+            
+        }
+
+        ul {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+
+
+        }
+
+        li {
+            list-style: none;
+            margin-top: 5px;
+        }
+
+        li a {
+            text-decoration: none;
+            color: gray;
+            transition: 0.2s ease-in;
+        }
+
+        li a:hover {
+            color: orangered;
+
+        }
+
+        .navbar {
+            height: 147px;
+            background-color: rgb(83, 70, 70);
+            
+            
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            transform: translate(0px,30px);
+        }
+
+        .logo img {
+            height: 110px;
+            width: 120px;
+        }
+
+        .logo h1 {
+            color: white;
+
+        }
+
+        span {
+            color: rgb(16, 236, 16);
+        }
+
+        .content {
+            margin-top: -30px;
+            transform: translate(100px, 0px);
+
+        }
+
+        .btn {
+            height: 37px;
+            width: 110px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.2s ease-in;
+            border: none;
+        }
+
+        .btn:hover {
+            background-color: orangered;
+        }
+        .btn a{
+            text-decoration: none;
+            color: black;
+        }
+
+        .search {
+            transform: translate(1100px, -80px);
+            display: flex;
+            align-items: center;
+
+        }
+
+        .icon {
+            height: 20px;
+            width: 27px;
+            border-radius: 6px;
+            background-color: violet;
+            box-shadow: 3px 3px 3px black;
+            transform: translate(27px, 0px);
+
+
+        }
+
+        .search input {
+            height: 20px;
+            width: 200px;
+            border-radius: 6px;
+            text-align: center;
+            box-shadow: 3px 3px 3px black;
+            border: none;
+        }
+        .pera{
+            margin-left: 50px;
+        }
+        .pera h1{
+            margin-top: 70px;
+            text-shadow: 5px 5px 5px gray;
+            color: orangered;
+        }
+        .pera p{
+            line-height: 25px;
+            margin-top: 30px;
+            font-family: sans-serif;
+             color: rgb(88, 84, 84);
+        }
+        .second img{
+            height: 100px;
+            width: 200px;
+            margin-left: 50px;
+            margin-top: 30px;
+            box-shadow: 10px 10px 10px gray;
+            
+        }
+        .banner2{
+            position: relative;
+            left: 600px;
+            top: 100px;
+        }
+        .heading h1{
+            color: orangered;
+            text-shadow: 5px 5px 5px gray;
+        }
+        .heading p{
+            line-height: 25px;
+            margin-top: 30px;
+            font-family: sans-serif;
+             color: rgb(88, 84, 84);
+        }
+        .r img{
+            height: 100px;
+            width: 200px;
+            margin-top: 30px;
+            box-shadow: 10px 10px 10px gray;
+            margin-left: 30px;    
+        }
+         footer {
+            height: 100px;
+            background-color: rgb(46, 42, 42);
+            margin-top: 150px;
+
+        }
+
+        .foot ul li {
+            color: gray;
+            font-weight: bold;
+        }
+
+        pre {
+            text-align: center;
+            color: rgb(233, 198, 198);
+            font-size: 14px;
+            margin-top: 7px;
+        }
+
+        .last p {
+            text-align: center;
+            color: gray;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+     <div class="header">
+        <ul>
+            <li><a href="http://127.0.0.1:5500/index.html">Home</a></li>
+            <li><a href="http://127.0.0.1:5500/about.html">About us</a></li>
+            <li><a href="http://127.0.0.1:5500/contact.html">Contact us</a></li>
+        </ul>
+    </div>
+
+    <div class="navbar">
+        <div class="logo">
+            <img src="/photos/logo2-removebg-preview.png" alt="">
+            <h1>Company <span>Name</span></h1>
+        </div>
+        <div class="content">
+            <ul>
+                <button class="btn"><a href="http://127.0.0.1:5500/web%20layout.html">Web Layouts</a></button>
+                <button class="btn"><a href="http://127.0.0.1:5500/logo.html">Logo</a></button>
+                <button class="btn"><a href="http://127.0.0.1:5500/Banner.html">Banner</a></button>
+                <button class="btn"><a href="http://127.0.0.1:5500/Flayer.html">Flayer</a></button>
+            </ul>
+        </div>
+        <div class="search">
+            <div class="icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <input type="text" placeholder="search hear">
+        </div>
+        <div class="Banner">
+            <div class="pera">
+                <h1><u>Banner Page</u></h1>
+                <p>“These banners are used for various promotional activities such as advertising new products, <br>sales, offers, and upcoming events. Their purpose is to attract attention quickly through bold colors, strong visuals, and clear messaging. <br>Banners help businesses highlight important information in a visually appealing way. They are commonly used on websites, <br>social media platforms, and online ads to increase visibility. A well-designed banner improves brand recognition and encourages <br> users to take action. Overall,banners play an important role in digital marketing and communication.”</p>
+            </div>
+            <div class="second">
+                <img src="/photos/4391868.jpg" alt="">
+                <img src="/photos/5938955.jpg" alt=""> <br>
+                <img src="/photos/8165880.jpg" alt="">
+                <img src="/photos/4685339.jpg" alt="">
+            </div>
+        </div>
+        <div class="banner2">
+            <div class="heading">
+                <h1><u>Recent Banners</u></h1>
+                <p>“These recent banners represent our latest design work created for different promotional campaigns. <br> Each banner focuses on clean layout, eye-catching visuals, and clear messaging to <br> maximize viewer attention. The designs were prepared for online ads, website promotions, and social <br>media announcements. These samples reflect our current style and the quality of work delivered in recent <br>projects.”</p>
+            </div>
+            <div class="r">
+                <img src="/photos/7923560.jpg" alt="">
+                <img src="/photos/6606387.jpg" alt=""> <br>
+                <img src="/photos/4685339.jpg" alt="">
+                <img src="/photos/6999884.jpg" alt="">
+            </div>
+        </div>
+
+        <footer>
+        <div class="foot">
+            <ul>
+                <li>Pages:</li>
+                <li>Home</li>
+                <li>About us </li>
+                <li>Contact us</li>
+                
+            </ul>
+        </div>
+        <div class="last">
+            <pre>Our Activities: Web graphics - Logo - Banner - Flayer - Broucher etc designing.</pre>
+            <p>Copyright 2010 by artiful tonu, All rights reserved. <br> Design a modern web 2.0 styled web layout.</p>
+        </div>
+    </footer>
+</body>
+</html>

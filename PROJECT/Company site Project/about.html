@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+        }
+
+        .header {
+            height: 30px;
+            background-color: black;
+            position: fixed;
+            width: 100%;
+            z-index: 1;
+        }
+
+        ul {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+
+
+        }
+
+        li {
+            list-style: none;
+            margin-top: 5px;
+        }
+
+        li a {
+            text-decoration: none;
+            color: gray;
+            transition: 0.2s ease-in;
+        }
+
+        li a:hover {
+            color: orangered;
+
+        }
+
+        .navbar {
+            height: 147px;
+            background-color: rgb(83, 70, 70);
+            
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            transform: translate(0px,30px);
+        }
+
+        .logo img {
+            height: 110px;
+            width: 120px;
+        }
+
+        .logo h1 {
+            color: white;
+
+        }
+
+        span {
+            color: rgb(16, 236, 16);
+        }
+
+        .content {
+            margin-top: -30px;
+            transform: translate(100px, 0px);
+
+        }
+
+        .btn {
+            height: 37px;
+            width: 110px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.2s ease-in;
+            border: none;
+        }
+
+        .btn:hover {
+            background-color: orangered;
+        }
+        .btn a{
+            text-decoration: none;
+            color: black;
+        }
+
+        .search {
+            transform: translate(1100px, -80px);
+            display: flex;
+            align-items: center;
+
+        }
+
+        .icon {
+            height: 20px;
+            width: 27px;
+            border-radius: 6px;
+            background-color: violet;
+            box-shadow: 3px 3px 3px black;
+            transform: translate(27px, 0px);
+
+
+        }
+
+        .search input {
+            height: 20px;
+            width: 200px;
+            border-radius: 6px;
+            text-align: center;
+            box-shadow: 3px 3px 3px black;
+            border: none;
+        }
+
+        .about {
+            margin-top: 110px;
+            text-align: center;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: larger;
+        }
+
+        .about p {
+            margin-top: 40px;
+            color: gray;
+        }
+
+        .card {
+            transform: translate(0px, 180px);
+            text-align: left;
+
+
+        }
+
+        .card p {
+            margin: 20px;
+            transform: translate(-20px, 0px);
+
+
+        }
+
+        .core {
+            transform: translate(0px, 350px);
+            text-align: center;
+            margin: 20px;
+            text-shadow: 10px 10px 10px gray;
+
+        }
+
+        .image {
+            transform: translate(400px, -250px);
+
+        }
+
+
+        .box {
+            display: flex;
+            justify-content: center;
+            margin-top: 50px;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .a {
+            height: 150px;
+            width: 180px;
+            background-color: rgb(218, 199, 199);
+            border-radius: 20px;
+            text-align: center;
+            transition: 0.4s ease;
+            box-shadow: 5px 5px 5px gray;
+        }
+
+        .a i {
+            font-size: 60px;
+            display: block;
+            margin: auto;
+
+            border-radius: 100%;
+        }
+
+        .a:hover {
+            background-color: orangered;
+        }
+
+        /* <!-- <--------------------------about section-------------------------->  */
+        .founder {
+            margin-top: 200px;
+            font-size: larger;
+            text-align: center;
+
+
+        }
+
+        .text {
+            margin-right: 700px;
+            margin-top: 120px;
+            transform: translate(700px, 0px);
+
+        }
+
+        h3 {
+            color: #00c7c0;
+        }
+
+        .text-b {
+            text-shadow: 10px 10px 10px gray;
+        }
+
+        .f-image {
+            transform: translate(-400px, -348px);
+
+        }
+
+        .last {
+            transform: translate(-420px, -300px);
+            color: gray;
+        }
+
+        footer {
+            height: 100px;
+            background-color: rgb(46, 42, 42);
+
+        }
+
+        .foot ul li {
+            color: gray;
+            font-weight: bold;
+        }
+
+        pre {
+            text-align: center;
+            color: rgb(233, 198, 198);
+            font-size: 14px;
+            margin-top: 7px;
+        }
+
+        .hello p {
+            text-align: center;
+            color: gray;
+            margin-top: 10px;
+        }
+        @media(max-width:768px){
+            .header{
+                height: auto;
+                width: auto;
+            }
+            .header ul{
+                flex-direction: column;
+            }
+            .navbar{
+                flex-direction: column;
+                background: none;
+            }
+            .search{
+                display: none;
+            }
+            .card{
+                
+            }
+                
+            
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <ul>
+            <li><a href="http://127.0.0.1:5500/index.html">Home</a></li>
+            <li><a href="http://127.0.0.1:5500/about.html">About us</a></li>
+            <li><a href="http://127.0.0.1:5500/contact.html">Contact us</a></li>
+        </ul>
+    </div>
+
+    <div class="navbar">
+        <div class="logo">
+            <img src="/photos/logo2-removebg-preview.png" alt="">
+            <h1>Company <span>Name</span></h1>
+        </div>
+        <div class="content">
+            <ul>
+                <button class="btn"><a href="http://127.0.0.1:5500/web%20layout.html">Web Layouts</a></button>
+                <button class="btn"><a href="http://127.0.0.1:5500/logo.html">Logo</a></button>
+                <button class="btn"><a href="http://127.0.0.1:5500/Banner.html">Banner</a></button>
+                <button class="btn"><a href="http://127.0.0.1:5500/Flayer.html">Flayer</a></button>
+            </ul>
+        </div>
+        <div class="search">
+            <div class="icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <input type="text" placeholder="search hear">
+        </div>
+
+        <section class="about ">
+            <div class="about us">
+                <h2><u>About Us</u></h2>
+                <p>"We are a creative design company providing web layouts, logos, banners,
+                    and promotional designs. Our focus is on delivering clean, user-friendly
+                    and effective designs for clients.
+
+                    Our team works with modern tools and follows professional design standards.
+                    We also create customized templates based on client requirements."
+
+                </p>
+            </div>
+            <div class="card">
+                <h1>Mission and Vision</h1>
+                <p>Mission: "Our mission is to create simple, user-friendly and visually clear designs that make
+                    websites <br>easier to use."</p>
+                <p>Vision: "Our vision is to deliver modern and reliable digital designs that help brands grow and
+                    <br>communicate better."
+                </p>
+            </div>
+            <div class="core">
+                <ul>
+                    <h1>Core Values</h1>
+                    <div class="box">
+                        <div class="a">
+                            <i class="fa-regular fa-lightbulb"></i>
+                            <p>Innovation</p>
+                        </div>
+
+                        <div class="a">
+                            <i class="fa-solid fa-martini-glass-citrus"></i>
+                            <p>Integrity</p>
+                        </div>
+
+                        <div class="a">
+                            <i class="fa-regular fa-circle-user"></i>
+                            <p>Customer-first approach</p>
+                        </div>
+
+                        <div class="a">
+                            <i class="fa-solid fa-wifi"></i>
+                            <p>Collaboration</p>
+                        </div>
+
+                        <div class="a">
+                            <i class="fa-regular fa-star"></i>
+                            <p>Quality</p>
+                        </div>
+                    </div>
+                </ul>
+            </div>
+            <div class=" image">
+                <img src="https://image.shutterstock.com/image-photo/diversity-teenagers-friends-friendship-team-260nw-338230931.jpg"
+                    alt="">
+
+            </div>
+        </section>
+        <section class="founder">
+            <div class=" text-b">
+                <h1>About The Founder</h1>
+            </div>
+            <div class="text">
+                <h3>BIO</h3>
+                <h2>Victor Thomas</h2>
+                <p>Dedicated to helping people connect through websites that are consistently top-ranked by Google,
+                    Victor
+                    has a passion for businesses, marketing, strategy, small businesses and the arts. <br>
+
+                    Before he founded Thomas Digital in 2010, Victor studied theater at New York University’s Tisch
+                    School
+                    of the Arts. The son of world-famous opera singer Jess Thomas, he initially hoped to follow in his
+                    father’s footsteps on the stage. <br>
+
+                    But his career took an unexpected turn when he used his knowledge of poker to pen a dating book
+                    called
+                    The King of Hearts: Playing Your Cards Right in the Game of Love. To promote his new book, Victor
+                    knew
+                    he needed a website, which he decided to create himself. It was then that he discovered his true
+                    passion: marketing and business. <br>
+
+                    The loss of both of his parents at a relatively young age caused Victor to re-examine his own life.
+                    Knowing that life is all too short, he decided to focus his personal and professional life on doing
+                    things he truly loved with people he enjoyed working and spending time with. He considers his
+                    clients to
+                    be among his friends and has formed lasting relationships with many of them.</p>
+            </div>
+
+            <div class="f-image">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.7Tzvqqo-U1IqWNmYwjizRwHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                    alt="">
+            </div>
+            <div class="last">
+                <h2>"When identifying your goals you <br>
+                    must first challenge your <br>
+                    assumptions." </h2>
+            </div>
+        </section>
+
+        <footer>
+            <div class="foot">
+                <ul>
+                    <li>Pages:</li>
+                    <li>Home</li>
+                    <li>About us </li>
+                    <li>Contact us</li>
+
+                </ul>
+            </div>
+            <div class="hello">
+                <pre>Our Activities: Web graphics - Logo - Banner - Flayer - Broucher etc designing.</pre>
+                <p>Copyright 2010 by artiful tonu, All rights reserved. <br> Design a modern web 2.0 styled web layout.
+                </p>
+            </div>
+        </footer>
+</body>
+
+</html>
