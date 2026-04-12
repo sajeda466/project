@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Zayka Junction</title>
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👑</text></svg>">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        .contact-info-card {
+            background-color: var(--bg-card);
+            padding: 2rem;
+            border-radius: var(--radius-md);
+            margin-bottom: 2rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+            box-shadow: var(--shadow-dark);
+        }
+
+        .contact-icon {
+            font-size: 2rem;
+            color: var(--primary-gold);
+        }
+
+        .map-container {
+            width: 100%;
+            height: 400px;
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            border: 2px solid var(--bg-card-hover);
+        }
+
+        @media (max-width: 900px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Zayka Junction</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="reservation.html">Reservation</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Get in Touch</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / <span>Contact</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact Section -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid">
+                
+                <!-- Contact Details -->
+                <div>
+                    <h2 class="text-gold" style="margin-bottom: 2rem;">Contact Information</h2>
+                    
+                    <div class="contact-info-card">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;">Our Location</h3>
+                            <p class="text-muted">123 Royal Street, Culinary District<br>FoodCity, FC 10023</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-card">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;">Phone Number</h3>
+                            <p class="text-muted">+1 (555) 123-4567<br>+1 (555) 987-6543</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-card">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;">Email Address</h3>
+                            <p class="text-muted">info@zaykajunction.com<br>reservations@zaykajunction.com</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div>
+                    <h2 class="text-gold" style="margin-bottom: 2rem;">Send Us a Message</h2>
+                    <form id="contactForm" style="background-color: var(--bg-card); padding: 2rem; border-radius: var(--radius-md);">
+                        <div class="form-group">
+                            <label for="conName">Your Name</label>
+                            <input type="text" id="conName" class="form-control" placeholder="John Doe">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="conEmail">Your Email</label>
+                            <input type="email" id="conEmail" class="form-control" placeholder="john@example.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="conSubject">Subject</label>
+                            <input type="text" id="conSubject" class="form-control" placeholder="Inquiry about private dining">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="conMessage">Your Message</label>
+                            <textarea id="conMessage" class="form-control" rows="5" placeholder="How can we help you?"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                </div>
+                
+            </div>
+            
+            <!-- Map Placeholder -->
+            <div style="margin-top: 4rem;">
+                <h2 class="text-center text-gold" style="margin-bottom: 2rem;">Find Us on the Map</h2>
+                <div class="map-container">
+                    <!-- Embed Google Maps here, using a placeholder iframe pointing to Google Maps generic location -->
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.2599723555546!2d-73.98808168459371!3d40.755191279327575!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259abb1d46b41%3A0x7d9753e1a0d8e20f!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1625695026521!5m2!1sen!2sus" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Zayka Junction. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to top -->
+    <button id="scrollTopBtn" title="Go to top">↑</button>
+
+    <!-- JS Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>
